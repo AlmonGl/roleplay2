@@ -54,6 +54,7 @@ function GlobalPage() {
                 score: 0,
                 activeGlobalPageImageView: true,
                 imageViewId: 53,
+                counter: demo.counter+1,
 
             });
         updateDoc(doc(db, "players", player.id.toString()),
