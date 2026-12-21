@@ -23,14 +23,14 @@ export const WorldMaps = [
     { id: 21, name: 'Средние века', tip: "BarbarKingdomsBlank", path: '/assets/maps/mapBarbarKingdomsBlank.jpg' },
     { id: 22, name: 'Новое время', tip: "1898 колонии", path: '/assets/maps/World_1898_empires_colonies_territory.png' },
     { id: 23, name: 'Новое время', tip: "13 колоний", path: '/assets/maps/13colonies.jpg' },
-    
-
+    { id: 24, name: 'Раздробленость на Руси', tip: "Раздр.Русь", path: '/assets/maps/razdrobl.png' },
+    { id: 24, name: 'Завоевания А. Македонского', tip: "Македонский", path: '/assets/maps/MacedonEmpire.jpg' },
     
     
 ];
 
 export const Images = [
-    { id: 0, name: 'Секция: Николай I', path: '/assets/images/N1-1.jpg' },
+    { id: 0, name: 'QR code', tip: "QR code", path: '/assets/images/qr-code.png' },
     { id: 1, name: 'Секция: Николай I', path: '/assets/images/N1-2.jpg' },
     { id: 2, name: 'Секция: Николай I', path: '/assets/images/N1-3.jpg' },
     { id: 3, name: 'Секция: Николай I', path: '/assets/images/N1-4.jpg' },
@@ -83,7 +83,8 @@ export const Images = [
     { id: 50, name: 'Средние века', tip: "схема замка", path: '/assets/images/замокДонжон.jpg' },
     { id: 51, name: 'Средние века', tip: "рыцарский турнир", path: '/assets/images/рыцарскийТурнир.jpg' },
     { id: 52, name: 'Средние века', tip: "феодальная лестница", path: '/assets/images/феод_лестн.jpg' },
-    { id: 53, name: 'QR code', tip: "QR code", path: '/assets/images/qr-code.png' },
+    { id: 53, name: 'Секция: Николай I', path: '/assets/images/N1-1.jpg' },
+    
 ];
 
 
